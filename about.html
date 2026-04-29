@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Ronald Goyne | Licensed Master Plumber in Houston & League City</title>
+    <meta name="description" content="Learn the story of Texas Master Plumber. Ronald Goyne, a licensed Master Plumber with over 15 years of experience serving Houston and League City families.">
+    <meta name="keywords" content="Ronald Goyne plumber, Texas Master Plumber history, licensed plumber houston tx, master plumber league city">
+    <link rel="canonical" href="https://www.texasmasterplumberllc.com/about.html">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Ronald Goyne",
+      "jobTitle": "Master Plumber",
+      "worksFor": {
+        "@type": "LocalBusiness",
+        "name": "Texas Master Plumber"
+      },
+      "description": "Licensed Texas Master Plumber with over 15 years of experience in residential and commercial plumbing."
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/layout.css">
+    <style>
+        :root {
+            --glass-bg: rgba(255, 255, 255, 0.85);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        .about-hero {
+            position: relative;
+            padding: 120px 0 60px;
+            background: url('./images/remove_peoples_from_202604271250.jpeg') no-repeat center center/cover;
+            color: white;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .about-hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: linear-gradient(to right, rgba(13, 27, 37, 0.9), rgba(13, 27, 37, 0.4));
+            z-index: 1;
+        }
+
+        .about-hero .container {
+            position: relative;
+            z-index: 2;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(48px, 8vw, 84px);
+            max-width: 800px;
+            line-height: 1;
+            margin-bottom: 24px;
+        }
+
+        .section-title {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 42px;
+            color: #1e293b;
+            margin-bottom: 24px;
+            letter-spacing: -1.5px;
+        }
+
+        /* Ronald's Story Section */
+        .ronald-story-section {
+            padding: 100px 0;
+            background: #f8fafc;
+        }
+
+        .story-grid {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 100px;
+            padding: 100px 0;
+            align-items: start;
+        }
+
+        .story-content {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #475569;
+        }
+
+        .story-content p {
+            margin-bottom: 24px;
+        }
+
+        .story-content h3 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: 28px;
+            color: #1e293b;
+            margin-top: 40px;
+            margin-bottom: 20px;
+        }
+
+        .story-image-wrapper {
+            position: sticky;
+            top: 120px;
+        }
+
+        .story-image {
+            width: 100%;
+            border-radius: 40px;
+            box-shadow: 0 40px 80px rgba(0,0,0,0.12);
+            object-fit: cover;
+        }
+
+        /* Loyalty Guarantee Section Redesign */
+        .guarantee-section-new {
+            background: #0A1C3A;
+            color: white;
+            padding: 40px 0;
+            border-radius: 32px;
+            margin: 40px 0;
+            overflow: hidden;
+        }
+
+        .guarantee-flex {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            justify-content: space-between;
+        }
+
+        .guarantee-text {
+            flex: 1.2;
+            padding-left: 60px;
+        }
+
+        .guarantee-image-side {
+            flex: 0.8;
+            height: 600px;
+            position: relative;
+        }
+
+        .guarantee-image-side img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            object-position: bottom right;
+        }
+
+        .guarantee-badge-large {
+            width: 140px;
+            margin-bottom: 30px;
+        }
+
+        .guarantee-text h2 {
+            font-family: 'Bricolage Grotesque', sans-serif;
+            font-size: clamp(32px, 5vw, 56px);
+            margin-bottom: 24px;
+            line-height: 1.1;
+        }
+
+        .guarantee-text p {
+            font-size: 20px;
+            opacity: 0.9;
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(26, 86, 219, 0.7); }
+            70% { transform: scale(1); box-shadow: 0 0 0 10px rgba(26, 86, 219, 0); }
+            100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(26, 86, 219, 0); }
+        }
+
+        @media (max-width: 1024px) {
+            .story-grid { grid-template-columns: 1fr; gap: 40px; }
+            .story-image-wrapper { position: static; }
+            .guarantee-flex { flex-direction: column; text-align: center; }
+            .guarantee-text { padding: 40px; }
+            .guarantee-image-side { height: 400px; width: 100%; }
+        }
+    </style>
+
+  <link rel="icon" type="image/png" href="./images/Enhance_facial_anatomy_202604251645.png">
+  <link rel="apple-touch-icon" href="./images/Enhance_facial_anatomy_202604251645.png">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Texas Master Plumber">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Meet Ronald Goyne | Licensed Master Plumber in Houston & League City">
+  <meta property="og:description" content="Learn the story of Texas Master Plumber. Ronald Goyne, a licensed Master Plumber with over 15 years of experience serving Houston and League City families.">
+  <meta property="og:url" content="https://www.texasmasterplumberllc.com/about.html">
+  <meta property="og:image" content="https://www.texasmasterplumberllc.com/images/Enhance_facial_anatomy_202604251645.png">
+  <meta property="og:image:alt" content="Texas Master Plumber - Licensed Houston Plumber">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Meet Ronald Goyne | Licensed Master Plumber in Houston & League City">
+  <meta name="twitter:description" content="Learn the story of Texas Master Plumber. Ronald Goyne, a licensed Master Plumber with over 15 years of experience serving Houston and League City families.">
+  <meta name="twitter:image" content="https://www.texasmasterplumberllc.com/images/Enhance_facial_anatomy_202604251645.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://www.texasmasterplumberllc.com/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://www.texasmasterplumberllc.com/about.html"
+      }
+    ]
+  }
+  </script>
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <meta name="theme-color" content="#1a56db">
+  <meta name="geo.region" content="US-TX">
+  <meta name="geo.placename" content="League City, Houston, Texas">
+  <meta name="geo.position" content="29.5074;-95.0949">
+  <meta name="ICBM" content="29.5074, -95.0949">
+</head>
+<body>
+    <header>
+    <div class="container nav-content">
+      <a href="./index.html" class="logo">
+        <img src="./images/Enhance_facial_anatomy_202604251645.png" alt="Texas Master Plumber">
+      </a>
+
+      <nav class="nav-links">
+        <div class="nav-item"><a href="./index.html">Home</a></div>
+        <div class="nav-item">
+          <a href="#">Plumbing</a>
+          <div class="dropdown">
+            <a href="./services/water-leak-repair.html">Water Leak Repair</a>
+            <a href="./services/faucets-sinks.html">Faucets & Sinks</a>
+            <a href="./services/toilets.html">Toilet Trouble</a>
+            <a href="./services/showers-baths.html">Shower & Bath</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#">Drains</a>
+          <div class="dropdown">
+            <a href="./services/drains.html">Drain Cleaning</a>
+            <a href="./services/sewer-replacement.html">Sewer Replacement</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <a href="#">Water Heaters</a>
+          <div class="dropdown">
+            <a href="./specials/water-heater-installations.html">Installation</a>
+            <a href="./services/water-heaters.html">Repairs</a>
+            <a href="./services/preferred-brands.html">Preferred Brands</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="./services/gas-lines.html">Gas</a></div>
+        <div class="nav-item">
+          <a href="#">Specials</a>
+          <div class="dropdown">
+            <a href="./specials/garbage-disposal.html">Garbage Disposal</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="./vlog.html">VLOG</a></div>
+        <div class="nav-item"><a href="./contact.html">Contact</a></div>
+      </nav>
+
+      <a href="tel:8327369561" class="btn btn-primary">
+        Call Us
+      </a>
+      <div class="mobile-toggle" onclick="toggleMenu()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+    <section class="about-hero">
+        <div class="container" style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+            <span class="credential-tag" style="background: var(--blue); color: white; display: inline-block; margin-bottom: 20px; border-radius: 9999px; padding: 8px 24px;">Established 2005</span>
+            <h1 style="text-align: center;">The Journey of <br><span style="color: var(--accent);">Texas Master Plumber</span></h1>
+            <p style="font-size: 20px; max-width: 600px; opacity: 0.9; margin-left: auto; margin-right: auto;">A story of hard work, mastery, and a commitment to being your local neighborhood plumber.</p>
+        </div>
+    </section>
+
+    <!-- Chapter 1: The Foundation (High Impact Storytelling) -->
+    <section class="ronald-story-section" style="background: white; padding: 120px 0 0;">
+        <div class="container">
+            <div class="story-grid" style="grid-template-columns: 1fr 1fr; gap: 80px; align-items: start;">
+                <!-- Left Column: Sticky Portrait with Modern Frame -->
+                <div class="story-image-wrapper reveal" style="position: sticky; top: 140px;">
+                    <div style="position: relative; padding: 20px;">
+                        <!-- Decorative Frame -->
+                        <div style="position: absolute; inset: 0; border: 2px solid #f1f5f9; border-radius: 60px; transform: rotate(-3deg);"></div>
+                        <img src="./images/stephen-sanders-tall.png" alt="Ronald Goyne" class="story-image" style="width: 100%; border-radius: 50px; position: relative; z-index: 2; box-shadow: 0 50px 100px -20px rgba(0,0,0,0.15);" loading="lazy" decoding="async">
+                        
+                        <!-- Premium Status Badge -->
+                        <div style="position: absolute; bottom: 40px; right: -20px; background: white; padding: 20px 30px; border-radius: 30px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); z-index: 3; border: 1px solid #f1f5f9; display: flex; align-items: center; gap: 15px;">
+                            <div style="height: 12px; width: 12px; background: #3b82f6; border-radius: 50%; box-shadow: 0 0 20px #3b82f6; animation: pulse 2s infinite;"></div>
+                            <div style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 16px; color: #1e293b;">TX MPL: 36151</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Narrative Chapters -->
+                <div class="story-content reveal">
+                    <span class="text-blue-600 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Chapter One</span>
+                    <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(48px, 6vw, 84px); font-weight: 800; line-height: 0.9; letter-spacing: -4px; color: #1e293b; margin-bottom: 40px;">The Man Behind The License.</h2>
+                    
+                    <div style="font-size: 24px; line-height: 1.5; color: #1e293b; font-weight: 600; margin-bottom: 48px; position: relative; padding-left: 30px; border-left: 4px solid #3b82f6;">
+                        "I didn't choose plumbing. Plumbing chose me—on a Monday morning, with a phone number and a promise of hard work."
+                    </div>
+
+                    <div style="color: #64748b; font-size: 19px; line-height: 1.8;" class="space-y-8">
+                        <p>Hello! My name is <strong>Ronald Goyne</strong>. I am the owner of Texas Master Plumber, LLC. I started this business in 2005, but my story in the plumbing, repair, and drain cleaning business stretches back to 1989.</p>
+                        
+                        <p>I was a “grunt” and a “gofer” for the first year of my career. I was hired as an electrician's helper, doing whatever was asked—and then some. I rode with electricians, HVAC technicians, and plumbers. I was installing equipment, wiring, digging ditches, and crawling under houses and through attics. I remember 12-hour days where, even after being dropped off, I'd help answer the phones off the clock. I wanted to be more than just a technician; I wanted to understand the soul of the business.</p>
+
+                        <div style="background: #f8fafc; padding: 50px; border-radius: 40px; border: 1px solid #f1f5f9; margin: 60px 0;">
+                            <h3 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 32px; font-weight: 800; color: #1e293b; margin-bottom: 20px;">The Epiphany</h3>
+                            <p style="margin-bottom: 0;">Nobody goes through school saying, “I want to be a plumber when I grow up.” I was delivering pizzas and realized I couldn't make a living at a part-time job. One evening, I asked my mother, “What am I going to do with my life?” She handed me a phone number: “Call your uncle.” I did. I started the following Monday.</p>
+                        </div>
+
+                        <h3 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 42px; font-weight: 800; color: #1e293b; margin-top: 80px; letter-spacing: -2px;">Into the Grind.</h3>
+                        <p>As a non-morning person, commuting from Clear Lake to Spring Branch by 7:00 AM for minimum wage was a grueling start. Yet, working 70-80 hours a week made the overtime and the trade I was mastering worth every mile. That dedication allowed me to earn my Journeyman Plumber License in less than three years—well ahead of the typical four-year track.</p>
+
+                        <p>By 1992, I was a multi-trade technician, but the physical toll of Houston attics in the summer confirmed my true path. I had immense respect for HVAC, but I was a plumber at heart. I eventually told my boss I was focusing solely on plumbing, choosing to master the field where I felt I could provide the most value.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 2: Scaling the Operations -->
+    <section class="ronald-story-section" style="background: #f1f5f9; padding: 100px 0;">
+        <div class="container">
+            <div class="story-grid" style="grid-template-columns: 1.2fr 0.8fr; gap: 80px; align-items: center;">
+                <div class="story-content reveal">
+                    <span class="text-blue-600 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Chapter Two</span>
+                    <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(42px, 5vw, 64px); font-weight: 800; line-height: 1; letter-spacing: -3px; color: #1e293b; margin-bottom: 30px;">Learning Curves.</h2>
+                    <div style="color: #64748b; font-size: 18px; line-height: 1.8;">
+                        <p>As I said before, I would stay late to let traffic die down before making the long drive home. Having nothing to do while I waited, I met people in the office, made friends, and helped answer phones for a couple of hours each night. They showed me the ropes and trained me on the computer so I could book calls.</p>
+                        <p>After several months, word got back to upper management. They asked me to help dispatch in the evenings and weekends. It wasn't a pay raise, but it felt like a promotion. Less time digging ditches and more time learning about operations: scheduling, estimating, quality control, and customer care. Eventually, I moved into a supervisor role and joined the office permanently.</p>
+                    </div>
+                </div>
+                <div class="reveal">
+                    <div style="width: 100%; border-radius: 40px; overflow: hidden; box-shadow: 0 30px 60px rgba(0,0,0,0.1); background: white; padding: 15px;">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3472.93655160359!2d-95.09708!3d29.5075!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x86409d9494444445%3A0x4444444444444444!2s203%20W%20League%20City%20Pkwy%2C%20League%20City%2C%20TX%2077573!5e0!3m2!1sen!2sus!4v1714150000000!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="400" 
+                            style="border:0; border-radius: 30px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                        <div style="padding: 20px 10px 5px;">
+                            <h3 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 18px; margin-bottom: 5px; color: #1e293b;">Our Location</h3>
+                            <p style="font-size: 14px; color: #64748b;">203 W. League City Parkway,<br>League City, TX 77573</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 3: The Master's Path -->
+    <section class="ronald-story-section" style="background: white; padding: 100px 0;">
+        <div class="container" style="max-width: 900px; text-align: center;">
+            <div class="reveal">
+                <span class="text-blue-600 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Chapter Three</span>
+                <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(42px, 5vw, 64px); font-weight: 800; line-height: 1; letter-spacing: -3px; color: #1e293b; margin-bottom: 40px;">Moving On Up.</h2>
+                <div style="font-size: 24px; line-height: 1.5; color: #1e293b; font-weight: 600; margin-bottom: 48px; background: #f8fafc; padding: 40px; border-radius: 30px; border: 1px solid #f1f5f9;">
+                    "I was offered a promotion as plumbing manager, with one stipulation: I had to get my Master Plumber License. I passed on the first try. Behold, I was a Texas Master Plumber."
+                </div>
+                <div style="color: #64748b; font-size: 18px; line-height: 1.8; text-align: left;">
+                    <p>By 2002, I was in management, driving across town again to our South Houston location. Over the next two years, I took on the role of Operations Manager for Plumbing, HVAC, and Warehouse. It had its ups and downs, but eventually, the business slowed, and I was laid off. It was the corporate world becoming a little too political—the best thing that could have happened, even if it seemed like the worst at the time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter 4: Defining Mastery -->
+    <section class="ronald-story-section" style="background: #0d1b25; color: white; padding: 100px 0;">
+        <div class="container">
+            <div class="story-grid" style="grid-template-columns: 0.8fr 1.2fr; gap: 80px; align-items: center;">
+                <div class="reveal">
+                    <img src="./images/remove_this_2K_202604262303.jpeg" alt="Texas Master Plumber Pride" style="width: 100%; border-radius: 40px; box-shadow: 0 30px 60px rgba(0,0,0,0.3);" loading="lazy" decoding="async">
+                </div>
+                <div class="story-content reveal">
+                    <span class="text-blue-400 font-bold uppercase tracking-[0.3em] text-xs mb-6 block">Chapter Four</span>
+                    <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(42px, 5vw, 64px); font-weight: 800; line-height: 1; letter-spacing: -3px; color: white; margin-bottom: 30px;">A Season of Change.</h2>
+                    <div style="color: rgba(255,255,255,0.7); font-size: 18px; line-height: 1.8;">
+                        <p>I bounced between companies, trying to start plumbing divisions for others, but none of them wanted to let me do what I knew how to do. After a pep talk from an old supervisor, I left with a chip on my shoulder and a determination to show the world what I could do. I took a leap of faith, supported by my wife and family, and started my own business.</p>
+                        <p>I needed a name that described who I had become. It took 13 years to become a Texas Master Plumber, and to my surprise, there was no other "Texas Master Plumber" incorporated in the county or state at the time. I became THE <strong>"Texas Master Plumber"</strong>.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Epilogue: The Commitment -->
+    <section class="ronald-story-section" style="background: white; padding: 120px 0;">
+        <div class="container" style="max-width: 800px; text-align: center;">
+            <div class="reveal">
+                <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: clamp(32px, 4vw, 48px); font-weight: 800; line-height: 1.1; letter-spacing: -2px; color: #1e293b; margin-bottom: 30px;">That’s My Story and<br>I’m Sticking To It!</h2>
+                <p style="font-size: 20px; line-height: 1.7; color: #475569; margin-bottom: 40px;">
+                    I want to be your plumber. I fix things. When you call the other guy and he can’t figure it out, call me. Plumbing service and repair is my forte, and I believe in the old saying: <strong>“If it ain’t broken, don’t fix it!”</strong>
+                </p>
+                <p style="font-size: 18px; color: #64748b; margin-bottom: 48px;">
+                    I will never do more than what needs to be done. From drain cleaning to water heaters, I’ll get the job done right—or I won't charge you.
+                </p>
+                
+                <div style="display: flex; flex-direction: column; align-items: center; gap: 10px;">
+                    <span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px; color: #1e293b;">Ronald Goyne</span>
+                    <span style="color: #3b82f6; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; font-size: 14px;">President / CEO, Texas Master Plumber, LLC.</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Redesigned Loyalty Guarantee Section -->
+    <div class="container">
+        <section class="guarantee-section-new reveal" style="padding: 60px 0;">
+            <div class="guarantee-flex" style="display: flex; align-items: center; gap: 60px; justify-content: space-between; max-width: 1100px; margin: 0 auto; padding: 0 40px;">
+                <div class="guarantee-text" style="flex: 1.5; text-align: left;">
+                    <h2 style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 48px; margin-bottom: 20px; line-height: 1.1; color: white;">The TMP <br>Loyalty Guarantee</h2>
+                    <p style="font-size: 19px; opacity: 0.9; line-height: 1.6; margin-bottom: 30px;">Finally, we stand behind our work with a Guarantee, and the work we perform at your home or business is backed by our TMP Loyalty Guarantee. That means we will get the job done right, fast, and on time every time.</p>
+                    <p style="font-weight: 800; color: var(--accent); font-size: 22px; margin-bottom: 30px;">“If it ain’t broken, don’t fix it!”</p>
+                    <a href="tel:8327369561" class="btn btn-primary">Call Ronald Today</a>
+                </div>
+                <div class="guarantee-image" style="flex: 0.5; text-align: right;">
+                    <img src="./images/loyalty-guarantee.png" alt="TMP Loyalty Guarantee" style="width: 200px; height: auto;" loading="lazy" decoding="async">
+                </div>
+            </div>
+        </section>
+    </div>
+
+            <footer class="footer-new">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-top-left">
+          Texas Master Plumber LLC is a member of the <strong>HomeBlue Contractor Network</strong> - Plumber. Proudly
+          serving League City, Houston, and the surrounding areas since 2007. We are dedicated to providing the highest
+          quality plumbing services with integrity and professionalism.
+        </div>
+        <div class="footer-top-right" style="flex-direction: column; align-items: flex-end; gap: 8px; display: flex;">
+          <div
+            style="font-weight: 700; color: #fff; font-size: 16px; letter-spacing: 0.5px; width: 100%; text-align: left;">
+            Our Reviews</div>
+          <div style="display: flex; gap: 16px; align-items: center;">
+            <a href="https://www.yellowpages.com/kemah-tx/mip/texas-master-plumber-llc-25793922" target="_blank"
+              rel="noopener noreferrer" class="trust-badge-logo">
+              <img src="./images/Yp_lgt_s_rgb_pos.jpg" alt="YellowPages.com" title="YellowPages.com"
+                style="height:40px; width:auto; object-fit:contain;" loading="lazy" decoding="async">
+            </a>
+            <span class="trust-badge-logo">
+              <img src="./images/Enhance_facial_anatomy_202604211404.jpeg" alt="Future" title="Future"
+                style="height:40px; width:auto; object-fit:contain;" loading="lazy" decoding="async">
+            </span>
+            <a href="https://www.yelp.com/biz/texas-master-plumber-league-city?utm_medium=biz_embedded_content&utm_source=biz_badge&dd_referrer=https%3A%2F%2Fwww.texasmasterplumberllc.com%2F"
+              target="_blank" rel="noopener noreferrer" class="trust-badge-logo">
+              <img src="./images/Yelp_Logo.svg.png" alt="Yelp" title="Yelp"
+                style="height:40px; width:auto; object-fit:contain;" loading="lazy" decoding="async">
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>NAVIGATION</h4>
+          <ul>
+            <li><a href="./index.html">Home</a></li>
+            <li><a href="./about.html">About Us</a></li>
+            <li><a href="https://www.yelp.com/biz/texas-master-plumber-league-city">Customer Reviews</a></li>
+            <li><a href="./vlog.html">VLOG</a></li>
+            <li><a href="./contact.html">Contact Us</a></li>
+            <li><a href="./privacy-policy.html">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>CONTACT INFORMATION</h4>
+          <div class="footer-contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>203 W. League City Parkway,<br>League City, TX 77573</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+            </svg>
+            <span>(832) 736-9561</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+              </path>
+              <rect x="14" y="2" width="4" height="6" rx="1"></rect>
+            </svg>
+            <span>(832) 218-1080</span>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+            <span>service@texasmasterplumber.net</span>
+          </div>
+
+          <div class="tsbpe-block">
+            <div style="width:60px; text-align:center;">
+              <img src="./images/loyalty-guarantee.png" alt="TSBPE Logo" style="max-width:100%;" loading="lazy" decoding="async"
+                onerror="this.outerHTML='<span style=\'font-weight:bold;color:#fff\'>TSBPE Logo</span>'">
+            </div>
+            <div class="tsbpe-text">
+              Texas State Board of Plumbing<br>Examiners<br>
+              P.O. Box 4200, Austin, TX 78765<br>
+              (512) 936- 5200
+            </div>
+          </div>
+
+        </div>
+
+        <div class="footer-col">
+          <h4>SERVICE AREA</h4>
+          <p style="color: #cbd5e1; margin-bottom: 16px;">
+            Providing expert plumbing services to League City and surrounding communities:
+          </p>
+          <div class="service-tags">
+            <span class="service-tag">Alvin</span>
+            <span class="service-tag">Baytown</span>
+            <span class="service-tag">Bellaire</span>
+            <span class="service-tag">Clear Lake</span>
+            <span class="service-tag">Deer Park</span>
+            <span class="service-tag">Friendswood</span>
+            <span class="service-tag">Galveston</span>
+            <span class="service-tag">Houston</span>
+            <span class="service-tag">La Porte</span>
+            <span class="service-tag">League City</span>
+            <span class="service-tag">Missouri City</span>
+            <span class="service-tag">Pasadena</span>
+            <span class="service-tag">Pearland</span>
+            <span class="service-tag">Santa Fe</span>
+            <span class="service-tag">Seabrook</span>
+            <span class="service-tag">Texas City</span>
+            <span class="service-tag">Webster</span>
+          </div>
+
+          <!-- Social Icons Hidden for Professional Look (No client profiles yet) -->
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2014 - 2026 Texas Master Plumber, LLC. All Rights Reserved.</div>
+        <div>Approved by the Texas State Board Plumbing Examiners: License # TX MPL: 36151</div>
+      </div>
+    </div>
+  </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/layout.js"></script>
+    <script src="js/ai-support.js"></script>
+</body>
+</html>
+
